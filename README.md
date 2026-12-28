@@ -72,7 +72,7 @@ Key points:
 
 ## MODEL GRAPH
 *(Insert IV characteristics graph and optical power plots here)*
-<img width="1344" height="1080" alt="image" src="https://github.com/user-attachments/assets/d56563b5-a38f-4571-a346-d05d98336bc2" />
+
 
 ---
 
